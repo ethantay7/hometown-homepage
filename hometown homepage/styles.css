@@ -1,0 +1,87 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0;
+   font-family: "Schoolbell", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+#guide {
+    width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+
+    background: #2D6A4F;
+    color: white;
+
+    border-bottom: 6px solid #1B4332;
+    border-radius: 15px;
+}
+
+#guide-section {
+    background: #E9F5DB;
+    padding: 50px;
+    margin: 25px;
+}
+
+#hero h1,
+#hero h2 {
+    padding: 10px 18px;
+    border-radius: 10px;
+    text-shadow: 4px 4px 4px black;
+}
+
+#hero {
+    margin:25px 25px 25px 25px;
+    padding: 20px;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/7/75/GPRRAMKearney.jpg");
+    color: white;
+}
+
+.avatar {
+    width: 150px;
+    border-radius: 10px;
+}
+
+
+
+#activities {
+    text-align: center;
+    background: #F4F1DE;
+    margin: 25px;
+
+}
+
+.activity-images {
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+}
+
+.activity-image {
+    width:  200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50px;
+}
+
+.activity {
+    margin: 25px;
+    border: 2px solid #2D6A4F;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    
+}
+.activity:hover {
+    transform: scale(1.05);
+}
